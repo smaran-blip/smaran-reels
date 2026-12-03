@@ -27,9 +27,12 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-04-0700-varaha-avatar.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-04-0700-varaha-avatar.jpg",
   "status": {
-    "instagram": "ready",
-    "youtube": "ready"
+    "instagram": "scheduled",
+    "youtube": "scheduled"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b117868856820aba05dea9c",
+    "youtube": "6b117869856820aba05deb52"
+  },
   "pushed_at": "2026-12-03T19:36:49+05:30"
 }

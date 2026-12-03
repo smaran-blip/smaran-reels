@@ -27,9 +27,12 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-06-0700-rama-avatar.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-06-0700-rama-avatar.jpg",
   "status": {
-    "instagram": "ready",
-    "youtube": "ready"
+    "instagram": "scheduled",
+    "youtube": "scheduled"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b11789fb513ce208723b1fb",
+    "youtube": "6b1178a0a4f6933b6cc28290"
+  },
   "pushed_at": "2026-12-03T19:39:04+05:30"
 }

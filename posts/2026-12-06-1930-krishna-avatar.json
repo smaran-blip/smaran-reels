@@ -27,9 +27,12 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-06-1930-krishna-avatar.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-06-1930-krishna-avatar.jpg",
   "status": {
-    "instagram": "ready",
-    "youtube": "ready"
+    "instagram": "scheduled",
+    "youtube": "scheduled"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b1178be856820aba05e2081",
+    "youtube": "6b1178be0e91d24230d043f3"
+  },
   "pushed_at": "2026-12-03T19:39:38+05:30"
 }

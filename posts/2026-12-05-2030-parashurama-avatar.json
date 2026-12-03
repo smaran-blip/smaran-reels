@@ -27,9 +27,12 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-05-2030-parashurama-avatar.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-05-2030-parashurama-avatar.jpg",
   "status": {
-    "instagram": "ready",
-    "youtube": "ready"
+    "instagram": "scheduled",
+    "youtube": "scheduled"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b11789e0e91d24230d02e6f",
+    "youtube": "6b11789eb513ce208723b144"
+  },
   "pushed_at": "2026-12-03T19:38:32+05:30"
 }
