@@ -17,9 +17,11 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-31-2300-outbox-test.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-31-2300-outbox-test.jpg",
   "status": {
-    "instagram": "ready",
+    "instagram": "scheduled",
     "youtube": "ready"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b10433d6b6400d5f7e00e03"
+  },
   "pushed_at": "2026-12-03T17:39:59+05:30"
 }
