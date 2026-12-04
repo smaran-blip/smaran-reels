@@ -27,9 +27,12 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-07-1930-kalki-avatar.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-07-1930-kalki-avatar.jpg",
   "status": {
-    "instagram": "ready",
-    "youtube": "ready"
+    "instagram": "scheduled",
+    "youtube": "scheduled"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b12a39ac7c1bb0fce5534ab",
+    "youtube": "6b12a39b1aff23c60e68e659"
+  },
   "pushed_at": "2026-12-04T11:58:00+05:30"
 }
