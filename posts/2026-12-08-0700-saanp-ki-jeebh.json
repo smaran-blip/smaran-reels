@@ -22,9 +22,9 @@
     ],
     "pinned_comment": "आपने ये पहले सुना था? हाँ या ना 👇"
   },
-  "notes": "Voice: AI Awaaz Bunty (Punchy, Crisp and Reel King), speed 1.12; re-voiced 7 Dec (Radha version kept in radha/).",
+  "notes": "Voice: AI Awaaz Bunty (Punchy, Crisp and Reel King), speed 1.12; re-voiced 7 Dec (Radha version kept in radha/). Rebuilt 7 Dec with the fact-checked, voice-ready script (Adi Parva 34 order: Vinata freed, then the nagas bathe; no callback).",
   "id": "2026-12-08-0700-saanp-ki-jeebh",
-  "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-08-0700-saanp-ki-jeebh.mp4",
+  "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-08-0700-saanp-ki-jeebh-v2.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-08-0700-saanp-ki-jeebh.jpg",
   "status": {
     "instagram": "scheduled",
@@ -34,5 +34,9 @@
     "instagram": "6b1693db7fdb9995a0835e5d",
     "youtube": "6b1693db7efd394917f5b41b"
   },
-  "pushed_at": "2026-12-07T16:38:28+05:30"
+  "pushed_at": "2026-12-07T16:38:28+05:30",
+  "previous_videos": [
+    "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-08-0700-saanp-ki-jeebh.mp4"
+  ],
+  "repushed_at": "2026-12-07T19:47:53+05:30"
 }
