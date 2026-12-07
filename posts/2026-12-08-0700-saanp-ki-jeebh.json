@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-08-0700-saanp-ki-jeebh.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b1693db7fdb9995a0835e5d"
+    "instagram": "6b1693db7fdb9995a0835e5d",
+    "youtube": "6b1693db7efd394917f5b41b"
   },
   "pushed_at": "2026-12-07T16:38:28+05:30"
 }
