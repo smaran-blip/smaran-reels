@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-10-1930-indra-101-saal.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b1694337efd394917f5f7e8"
+    "instagram": "6b1694337efd394917f5f7e8",
+    "youtube": "6b16943384562ca6f2eb2e9a"
   },
   "pushed_at": "2026-12-07T16:39:16+05:30"
 }
