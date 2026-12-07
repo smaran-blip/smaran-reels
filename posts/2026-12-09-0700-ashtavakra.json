@@ -22,9 +22,9 @@
     ],
     "pinned_comment": "आपके घर का सबसे होशियार बच्चा कौन? नाम लिखिए 👇"
   },
-  "notes": "Voice: AI Awaaz Bunty (Punchy, Crisp and Reel King), speed 1.12; re-voiced 7 Dec (Radha version kept in radha/).",
+  "notes": "Voice: AI Awaaz Bunty (Punchy, Crisp and Reel King), speed 1.12; re-voiced 7 Dec (Radha version kept in radha/). Rebuilt 7 Dec with the fact-checked, voice-ready script (Vana Parva 132-134: at age twelve, with his same-age uncle Shvetaketu).",
   "id": "2026-12-09-0700-ashtavakra",
-  "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-09-0700-ashtavakra.mp4",
+  "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-09-0700-ashtavakra-v2.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-09-0700-ashtavakra.jpg",
   "status": {
     "instagram": "scheduled",
@@ -34,5 +34,9 @@
     "instagram": "6b16940584562ca6f2eaf9da",
     "youtube": "6b1694063564661f451efd08"
   },
-  "pushed_at": "2026-12-07T16:38:52+05:30"
+  "pushed_at": "2026-12-07T16:38:52+05:30",
+  "previous_videos": [
+    "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-09-0700-ashtavakra.mp4"
+  ],
+  "repushed_at": "2026-12-07T19:58:21+05:30"
 }
