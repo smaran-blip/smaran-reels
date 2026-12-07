@@ -3,7 +3,7 @@
   "slot": "2026-12-10T07:00:00+05:30",
   "label": "ज्ञान कथा · दो पक्षी, एक पेड़",
   "instagram": {
-    "caption": "दो पक्षी एक पेड़ | मुण्डक उपनिषद (Two birds on one tree · Upanishad story in Hindi)\nएक पक्षी फल खा रहा है... दूसरा बस देख रहा है। आप इनमें से कौन हैं?\n\nये पहेली ऋग्वेद में भी है और मुण्डक उपनिषद में भी। एक पेड़, दो दोस्त पक्षी: पहला हर फल चखता है, मीठा तो खुश, कड़वा तो दुखी। दूसरा कुछ नहीं खाता, बस शांत बैठा देखता है। जिस दिन पहला पक्षी मुड़कर दूसरे को देख लेता है, उसका सारा दुख चला जाता है। पेड़ है शरीर, पहला पक्षी जीव, दूसरा परमात्मा, और दोनों एक ही पेड़ पर हैं।\n\nआप आज कौन से पक्षी हैं? 1 या 2, कमेंट में लिखिए 👇\n📤 इसे उस दोस्त को भेजिए जो हर बात की बहुत टेंशन लेता है\n\nऐसी और कथाएँ रोज़, सिर्फ़ स्मरण पर 🙏\n\n📖 स्रोत: मुण्डक उपनिषद 3.1.1–2; ऋग्वेद 1.164.20\n▶️ YouTube: smaranapp\n\n#दोपक्षी #मुण्डकउपनिषद #परमात्मा #उपनिषद #ज्ञानकथा"
+    "caption": "दो पक्षी एक पेड़ | मुण्डक उपनिषद (Two birds on one tree · Upanishad story in Hindi)\nएक पक्षी फल खा रहा है... दूसरा बस देख रहा है। आप इनमें से कौन हैं?\n\nये पहेली ऋग्वेद में भी है और मुण्डक उपनिषद में भी। एक पेड़, दो दोस्त पक्षी: पहला हर फल चखता है, मीठा तो खुश, कड़वा तो दुखी। दूसरा कुछ नहीं खाता, बस शांत बैठा देखता है। जिस दिन पहला पक्षी मुड़कर दूसरे को देख लेता है, उसका सारा दुख चला जाता है। शंकराचार्य के भाष्य के अनुसार पेड़ है शरीर, पहला पक्षी जीव, दूसरा परमात्मा, और दोनों एक ही पेड़ पर हैं।\n\nआप आज कौन से पक्षी हैं? 1 या 2, कमेंट में लिखिए 👇\n📤 इसे उस दोस्त को भेजिए जो हर बात की बहुत टेंशन लेता है\n\nऐसी और कथाएँ रोज़, सिर्फ़ स्मरण पर 🙏\n\n📖 स्रोत: मुण्डक उपनिषद 3.1.1–2; ऋग्वेद 1.164.20\n▶️ YouTube: smaranapp\n\n#दोपक्षी #मुण्डकउपनिषद #परमात्मा #उपनिषद #ज्ञानकथा"
   },
   "youtube": {
     "title": "एक पेड़, दो पक्षी: आप कौन से हैं? | Two Birds One Tree · Mundaka Upanishad",
@@ -22,9 +22,9 @@
     ],
     "pinned_comment": "आप आज कौन से पक्षी हैं? 1 या 2 👇"
   },
-  "notes": "Style changes mid-reel: Kalamkari, then Stained Glass from line 8. Voice: AI Awaaz Bunty (Punchy, Crisp and Reel King), speed 1.12; re-voiced 7 Dec (Radha version kept in radha/).",
+  "notes": "Style changes mid-reel: Kalamkari, then Stained Glass from line 8. Voice: AI Awaaz Bunty (Punchy, Crisp and Reel King), speed 1.12; re-voiced 7 Dec (Radha version kept in radha/). Rebuilt 7 Dec with the fact-checked, voice-ready script (Mundaka 3.1.1-2; tree/body reading credited to Shankara's bhashya).",
   "id": "2026-12-10-0700-do-pakshi-ek-ped",
-  "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-10-0700-do-pakshi-ek-ped.mp4",
+  "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-10-0700-do-pakshi-ek-ped-v2.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-10-0700-do-pakshi-ek-ped.jpg",
   "status": {
     "instagram": "scheduled",
@@ -34,5 +34,9 @@
     "instagram": "6b16943146c4dc5d5a328895",
     "youtube": "6b1694327efd394917f5f75f"
   },
-  "pushed_at": "2026-12-07T16:39:09+05:30"
+  "pushed_at": "2026-12-07T16:39:09+05:30",
+  "previous_videos": [
+    "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-10-0700-do-pakshi-ek-ped.mp4"
+  ],
+  "repushed_at": "2026-12-07T20:06:32+05:30"
 }
