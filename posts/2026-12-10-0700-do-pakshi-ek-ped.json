@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-10-0700-do-pakshi-ek-ped.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b16943146c4dc5d5a328895"
+    "instagram": "6b16943146c4dc5d5a328895",
+    "youtube": "6b1694327efd394917f5f75f"
   },
   "pushed_at": "2026-12-07T16:39:09+05:30"
 }
