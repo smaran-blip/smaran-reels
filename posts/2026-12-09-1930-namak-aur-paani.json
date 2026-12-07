@@ -22,9 +22,9 @@
     ],
     "pinned_comment": "ऐसी और कौन सी चीज़ है जो दिखती नहीं पर होती है? एक शब्द में 👇"
   },
-  "notes": "Voice: AI Awaaz Bunty (Punchy, Crisp and Reel King), speed 1.12; re-voiced 7 Dec (Radha version kept in radha/).",
+  "notes": "Voice: AI Awaaz Bunty (Punchy, Crisp and Reel King), speed 1.12; re-voiced 7 Dec (Radha version kept in radha/). Rebuilt 7 Dec with the fact-checked, voice-ready script (Chandogya 6.1.2: went at twelve, returned at twenty-four; no callback).",
   "id": "2026-12-09-1930-namak-aur-paani",
-  "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-09-1930-namak-aur-paani.mp4",
+  "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-09-1930-namak-aur-paani-v2.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-09-1930-namak-aur-paani.jpg",
   "status": {
     "instagram": "scheduled",
@@ -34,5 +34,9 @@
     "instagram": "6b1694307fdb9995a083a674",
     "youtube": "6b1694317efd394917f5f611"
   },
-  "pushed_at": "2026-12-07T16:39:02+05:30"
+  "pushed_at": "2026-12-07T16:39:02+05:30",
+  "previous_videos": [
+    "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-09-1930-namak-aur-paani.mp4"
+  ],
+  "repushed_at": "2026-12-07T20:03:02+05:30"
 }
