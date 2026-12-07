@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-11-0700-1000-gaayen-yajnavalkya.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b1694ce7fdb9995a083f3f8"
+    "instagram": "6b1694ce7fdb9995a083f3f8",
+    "youtube": "6b1694ce3564661f451f7478"
   },
   "pushed_at": "2026-12-07T16:41:25+05:30"
 }
