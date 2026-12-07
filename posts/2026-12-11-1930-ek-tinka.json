@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-11-1930-ek-tinka.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b1694cf3564661f451f74ba"
+    "instagram": "6b1694cf3564661f451f74ba",
+    "youtube": "6b1694d00215682ff0b5fded"
   },
   "pushed_at": "2026-12-07T16:39:27+05:30"
 }
