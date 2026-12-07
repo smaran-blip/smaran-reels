@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-09-0700-ashtavakra.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b16940584562ca6f2eaf9da"
+    "instagram": "6b16940584562ca6f2eaf9da",
+    "youtube": "6b1694063564661f451efd08"
   },
   "pushed_at": "2026-12-07T16:38:52+05:30"
 }
