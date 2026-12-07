@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-12-0700-dattatreya-24-guru.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b1694fa84562ca6f2eb9851"
+    "instagram": "6b1694fa84562ca6f2eb9851",
+    "youtube": "6b1694fb46c4dc5d5a32fe9c"
   },
   "pushed_at": "2026-12-07T16:39:40+05:30"
 }
