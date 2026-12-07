@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-12-1930-kach-sanjeevani.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b16c3601aabade460d096f1"
+    "instagram": "6b16c3601aabade460d096f1",
+    "youtube": "6b16c36147b9bc0d1dc949b7"
   },
   "pushed_at": "2026-12-07T18:05:10+05:30"
 }
