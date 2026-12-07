@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-09-1930-namak-aur-paani.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b1694307fdb9995a083a674"
+    "instagram": "6b1694307fdb9995a083a674",
+    "youtube": "6b1694317efd394917f5f611"
   },
   "pushed_at": "2026-12-07T16:39:02+05:30"
 }
