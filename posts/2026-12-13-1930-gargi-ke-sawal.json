@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-13-1930-gargi-ke-sawal.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b1a902b3abaaa22bacb02d7"
+    "instagram": "6b1a902b3abaaa22bacb02d7",
+    "youtube": "6b1a902b3abaaa22bacb02d8"
   },
   "pushed_at": "2026-12-07T17:38:42+05:30"
 }
