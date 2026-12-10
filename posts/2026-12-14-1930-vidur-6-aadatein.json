@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-14-1930-vidur-6-aadatein.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b1a902e722a9b915f1f6160"
+    "instagram": "6b1a902e722a9b915f1f6160",
+    "youtube": "6b1a902f3abaaa22bacb02e1"
   },
   "pushed_at": "2026-12-07T17:38:58+05:30"
 }
