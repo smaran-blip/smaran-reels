@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-14-0700-vivah-panchami.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b1a902cc8966e06c18c148a"
+    "instagram": "6b1a902cc8966e06c18c148a",
+    "youtube": "6b1a902d40383e059bf4f018"
   },
   "pushed_at": "2026-12-07T17:38:50+05:30"
 }
