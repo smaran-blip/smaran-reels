@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-13-0700-bhrigu-5-jawab.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b1a902983233f9e2de6dc8b"
+    "instagram": "6b1a902983233f9e2de6dc8b",
+    "youtube": "6b1a902983233f9e2de6dc8d"
   },
   "pushed_at": "2026-12-07T17:38:35+05:30"
 }
