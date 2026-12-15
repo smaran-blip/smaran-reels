@@ -1,6 +1,6 @@
 {
   "slug": "skanda-shashti-parikrama",
-  "slot": "2026-12-15T13:30:00+05:30",
+  "slot": "2026-12-15T09:00:00+05:30",
   "label": "स्कंद षष्ठी · गणेश-कार्तिकेय की परिक्रमा",
   "instagram": {
     "caption": "स्कंद षष्ठी | गणेश और कार्तिकेय की कथा (Skanda Shashti · Ganesha Kartikeya story in Hindi)\nएक भाई पूरी पृथ्वी की परिक्रमा पर निकला, दूसरे ने घर बैठे बाज़ी जीत ली!\n\nआज स्कंद षष्ठी है, भगवान कार्तिकेय का पर्व (अपना पंचांग देखें)। शिव पुराण के अनुसार शिव-पार्वती ने शर्त रखी: जो पहले पृथ्वी की परिक्रमा करके लौटेगा, उसका विवाह पहले होगा। कार्तिकेय तुरंत निकल पड़े। गणेश जी ने माता-पिता की पूजा करके सात बार उनकी परिक्रमा की, क्योंकि शास्त्र कहते हैं कि माता-पिता की पूजा और परिक्रमा से पृथ्वी की परिक्रमा का फल मिलता है। सिद्धि और बुद्धि से गणेश जी का विवाह हुआ, और पुत्र हुए क्षेम और लाभ। कार्तिकेय क्रौंच पर्वत चले गए, और वहीं शिव मल्लिकार्जुन ज्योतिर्लिंग के रूप में प्रकट हुए, जिसे परंपरा श्रीशैलम में मानती है।\n\nआज आपने माता-पिता के चरण छुए? हाँ या ना, कमेंट में लिखिए 👇\n📤 इसे अपने भाई या बहन को भेजिए, जिससे बचपन में हर बात पर होड़ लगती थी 😄\n\nऐसी कथाएँ रोज़, सिर्फ़ स्मरण पर 🙏\n\n📖 स्रोत: शिव पुराण, रुद्र संहिता, कुमार खंड 19–20; कोटिरुद्र संहिता 15\n▶️ YouTube: smaranapp\n\n#स्कंदषष्ठी #कार्तिकेय #गणेश #शिवपुराण #मल्लिकार्जुन"
@@ -22,14 +22,16 @@
     ],
     "pinned_comment": "आज आपने माता-पिता के चरण छुए? हाँ या ना लिखिए।"
   },
-  "notes": "Kerala mural style; voice Bunty (Punchy, Crisp and Reel King), speed 1.12. Shiva Purana Kumara Khanda 19–20 + Koti Rudra Samhita 15. Kartikeya never shown with a raised weapon; no Riddhi/Shubh labels; parents not shown scheming.",
+  "notes": "Kerala mural style; voice Bunty (Punchy, Crisp and Reel King), speed 1.12. Shiva Purana Kumara Khanda 19–20 + Koti Rudra Samhita 15. Kartikeya never shown with a raised weapon; no Riddhi/Shubh labels; parents not shown scheming. Posted at 9:00 AM (moved from 1:30 PM at the user's request; id keeps 1330).",
   "id": "2026-12-15-1330-skanda-shashti-parikrama",
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-15-1330-skanda-shashti-parikrama.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-15-1330-skanda-shashti-parikrama.jpg",
   "status": {
-    "instagram": "ready",
+    "instagram": "scheduled",
     "youtube": "ready"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b20b187de170f7913c77ec7"
+  },
   "pushed_at": "2026-12-15T08:33:21+05:30"
 }
