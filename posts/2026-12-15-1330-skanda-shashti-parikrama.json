@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-15-1330-skanda-shashti-parikrama.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b20b187de170f7913c77ec7"
+    "instagram": "6b20b187de170f7913c77ec7",
+    "youtube": "6b20b199f00666398ba385a4"
   },
   "pushed_at": "2026-12-15T08:33:21+05:30"
 }
