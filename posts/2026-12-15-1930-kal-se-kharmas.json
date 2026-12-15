@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-15-1930-kal-se-kharmas.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b20b19acc96372284478278"
+    "instagram": "6b20b19acc96372284478278",
+    "youtube": "6b20b19bde170f7913c77fa6"
   },
   "pushed_at": "2026-12-15T08:35:16+05:30"
 }
