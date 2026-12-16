@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-18-0700-kharmas-ke-5-kaam.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b22c44efc129efdca52516f"
+    "instagram": "6b22c44efc129efdca52516f",
+    "youtube": "6b22c459fc129efdca525d9f"
   },
   "pushed_at": "2026-12-16T19:48:52+05:30"
 }
