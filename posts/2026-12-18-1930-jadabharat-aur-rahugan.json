@@ -27,9 +27,11 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-18-1930-jadabharat-aur-rahugan.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-18-1930-jadabharat-aur-rahugan.jpg",
   "status": {
-    "instagram": "ready",
+    "instagram": "scheduled",
     "youtube": "ready"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b22c459f082642e832e1d55"
+  },
   "pushed_at": "2026-12-16T19:58:39+05:30"
 }
