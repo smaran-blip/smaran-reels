@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-17-0700-durga-ka-prakatya.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b22956d54ddd6d0839f6b66"
+    "instagram": "6b22956d54ddd6d0839f6b66",
+    "youtube": "6b22956d54ddd6d0839f6b68"
   },
   "pushed_at": "2026-12-16T17:08:32+05:30"
 }
