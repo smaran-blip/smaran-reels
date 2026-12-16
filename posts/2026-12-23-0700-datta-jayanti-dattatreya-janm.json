@@ -28,8 +28,10 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-23-0700-datta-jayanti-dattatreya-janm.jpg",
   "status": {
     "instagram": "ready",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
-  "buffer": {},
+  "buffer": {
+    "youtube": "6b22c4b97a580eacd93efc93"
+  },
   "pushed_at": "2026-12-16T22:17:33+05:30"
 }
