@@ -12,6 +12,8 @@ What the folder needs (same layout as every reel so far):
     narration.txt   one line per caption block (the approved script)
     voice/lNN.mp3   one file per line, or urls.txt with one AI Awaaz link per line (links last 24 h)
     anim.html       the page with TM (from tm.js), SCN, sceneStart(i) and renderAt(T)
+                    (felt-craft reels instead: "renderer": "felt" in reel.json + parts.js + scenes.py, drawn by
+                    felt_engine.py / felt_sprites.py from the felt kit; they sit in the reel folder or next to this script)
     audio_build.py  the reel's own SFX cue list; called as: audio_build.py voice.wav <voice dB> <drone> <sfx>
     reel.json       optional settings, see DEFAULTS below
 
@@ -38,6 +40,7 @@ DEFAULTS = {
     "fps": 30,
     "chrome": "/usr/bin/google-chrome",
     "cover": None,           # cover image; also picked up automatically from cover.jpg in the folder
+    "renderer": "svg",       # "svg" = anim.html in Chrome; "felt" = felt kit (felt_engine.py + parts.js + scenes.py)
 }
 STEPS = ["voice", "render", "join", "audio", "final", "check"]
 SR = 44100
@@ -163,6 +166,14 @@ def step_voice(d, cfg):
 
 
 # ---------------------------------------------------------------- render
+def felt_tool(d, name):
+    """felt kit script: the reel folder's own copy first, else the one next to make_reel.py."""
+    for p in (f"{d}/{name}", os.path.join(os.path.dirname(os.path.abspath(__file__)), name)):
+        if os.path.exists(p):
+            return p
+    sys.exit(f"felt reel but {name} not found: copy smaran-kit/felt/{name} into the reel folder")
+
+
 def page(pw, d, cfg):
     b = pw.chromium.launch(executable_path=cfg["chrome"], args=["--no-sandbox"])
     pg = b.new_page(viewport={"width": 1080, "height": 1920})
@@ -173,6 +184,9 @@ def page(pw, d, cfg):
 
 
 def scene_bounds(d, cfg):
+    if cfg["renderer"] == "felt":
+        r = run([sys.executable, felt_tool(d, "felt_engine.py"), d, "--bounds"], capture_output=True, text=True)
+        return json.loads(r.stdout.strip().splitlines()[-1])
     from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
         b, pg, errors = page(pw, d, cfg)
@@ -214,13 +228,20 @@ def step_render(d, cfg, only=None):
     json.dump(bounds, open(f"{d}/scenes/bounds.json", "w"))
     n = len(bounds) - 1
     todo = sorted(only) if only else list(range(n))
+    felt = cfg["renderer"] == "felt"
+    if felt:   # redraw any changed felt sprites first (unchanged ones are skipped)
+        run([sys.executable, felt_tool(d, "felt_sprites.py"), d])
     # balance workers by scene length, longest first
-    lanes = [[] for _ in range(min(cfg["workers"], len(todo)))]
+    nw = min(cfg["workers"], os.cpu_count() or 2) if felt else cfg["workers"]
+    lanes = [[] for _ in range(min(nw, len(todo)))]
     load = [0.0] * len(lanes)
     for i in sorted(todo, key=lambda i: bounds[i] - bounds[i + 1]):
         k = load.index(min(load)); lanes[k].append(i); load[k] += bounds[i + 1] - bounds[i]
     log(f"rendering {len(todo)} of {n} scenes on {len(lanes)} workers, {sum(load):.1f} s of video")
-    procs = [subprocess.Popen([sys.executable, __file__, d, "--worker", ",".join(map(str, lane))]) for lane in lanes if lane]
+    if felt:
+        procs = [subprocess.Popen([sys.executable, felt_tool(d, "felt_engine.py"), d, "--scenes", ",".join(map(str, lane))]) for lane in lanes if lane]
+    else:
+        procs = [subprocess.Popen([sys.executable, __file__, d, "--worker", ",".join(map(str, lane))]) for lane in lanes if lane]
     bad = [p for p in procs if p.wait() != 0]
     if bad:
         sys.exit("a render worker failed; fix the scene and re-run with --scenes")
@@ -344,7 +365,11 @@ def step_check(d, cfg):
 
 
 def step_sheet(d, cfg):
-    """Before any render: screenshot 12 moments straight from anim.html."""
+    """Before any render: screenshot 12 moments straight from anim.html (felt reels: from felt_engine.py)."""
+    if cfg["renderer"] == "felt":
+        run([sys.executable, felt_tool(d, "felt_sprites.py"), d])
+        run([sys.executable, felt_tool(d, "felt_engine.py"), d, "--sheet"])
+        return log("out/sheet.jpg written (felt)")
     from playwright.sync_api import sync_playwright
     os.makedirs(f"{d}/out", exist_ok=True)
     tmp = f"{d}/out/_sheet"; shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
