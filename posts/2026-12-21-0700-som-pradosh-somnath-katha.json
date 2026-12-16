@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-21-0700-som-pradosh-somnath-katha.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b22c4aa7a580eacd93ef8a9"
+    "instagram": "6b22c4aa7a580eacd93ef8a9",
+    "youtube": "6b22c4abfc129efdca5280ee"
   },
   "pushed_at": "2026-12-16T22:09:00+05:30"
 }
