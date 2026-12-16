@@ -28,10 +28,11 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-19-0700-pippalada-aur-shanidev.jpg",
   "status": {
     "instagram": "scheduled",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
   "buffer": {
-    "instagram": "6b22c47ff082642e832e251d"
+    "instagram": "6b22c47ff082642e832e251d",
+    "youtube": "6b22c480a1a061ab95c45b0f"
   },
   "pushed_at": "2026-12-16T22:03:12+05:30"
 }
