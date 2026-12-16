@@ -27,9 +27,11 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-19-1930-mokshada-ekadashi-raja-vaikhanas.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-19-1930-mokshada-ekadashi-raja-vaikhanas.jpg",
   "status": {
-    "instagram": "ready",
+    "instagram": "scheduled",
     "youtube": "ready"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b22c481382a1f277299abae"
+  },
   "pushed_at": "2026-12-16T22:04:41+05:30"
 }
