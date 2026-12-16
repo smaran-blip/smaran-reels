@@ -27,9 +27,11 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-20-0700-gita-jayanti-gita-kisne-suni.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-20-0700-gita-jayanti-gita-kisne-suni.jpg",
   "status": {
-    "instagram": "ready",
+    "instagram": "scheduled",
     "youtube": "ready"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b22c481a1a061ab95c45b13"
+  },
   "pushed_at": "2026-12-16T22:06:01+05:30"
 }
