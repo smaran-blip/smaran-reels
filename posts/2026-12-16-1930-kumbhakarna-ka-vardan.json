@@ -22,14 +22,18 @@
     ],
     "pinned_comment": "अगर आपको एक वरदान मिले, तो क्या माँगेंगे? एक शब्द में लिखिए।"
   },
-  "notes": "Shadow Puppet style; voice Bunty, speed 1.12. Uttara Kanda 10 + Yuddha Kanda 61; Indrasan/Nidrasan labelled लोकमान्यता; no devouring imagery.",
+  "notes": "Shadow Puppet style; voice Bunty, speed 1.12. Uttara Kanda 10 + Yuddha Kanda 61; Indrasan/Nidrasan labelled लोकमान्यता; no devouring imagery. v2: end-card share box was dark; fixed.",
   "id": "2026-12-16-1930-kumbhakarna-ka-vardan",
-  "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-16-1930-kumbhakarna-ka-vardan.mp4",
+  "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-16-1930-kumbhakarna-ka-vardan-v2.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-16-1930-kumbhakarna-ka-vardan.jpg",
   "status": {
     "instagram": "ready",
     "youtube": "ready"
   },
   "buffer": {},
-  "pushed_at": "2026-12-16T11:55:16+05:30"
+  "pushed_at": "2026-12-16T11:55:16+05:30",
+  "previous_videos": [
+    "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-16-1930-kumbhakarna-ka-vardan.mp4"
+  ],
+  "repushed_at": "2026-12-16T12:03:07+05:30"
 }
