@@ -28,8 +28,10 @@
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-22-0700-raikva-gadiwala-janashruti.jpg",
   "status": {
     "instagram": "ready",
-    "youtube": "ready"
+    "youtube": "scheduled"
   },
-  "buffer": {},
+  "buffer": {
+    "youtube": "6b22c4acfc129efdca5280f7"
+  },
   "pushed_at": "2026-12-16T22:12:00+05:30"
 }
