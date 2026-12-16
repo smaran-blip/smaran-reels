@@ -27,9 +27,11 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-21-0700-som-pradosh-somnath-katha.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-21-0700-som-pradosh-somnath-katha.jpg",
   "status": {
-    "instagram": "ready",
+    "instagram": "scheduled",
     "youtube": "ready"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b22c4aa7a580eacd93ef8a9"
+  },
   "pushed_at": "2026-12-16T22:09:00+05:30"
 }
