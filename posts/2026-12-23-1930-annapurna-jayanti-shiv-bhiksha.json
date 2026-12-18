@@ -27,9 +27,11 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-23-1930-annapurna-jayanti-shiv-bhiksha.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-23-1930-annapurna-jayanti-shiv-bhiksha.jpg",
   "status": {
-    "instagram": "ready",
+    "instagram": "scheduled",
     "youtube": "ready"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b25472115249c6a807b9a77"
+  },
   "pushed_at": "2026-12-16T22:23:27+05:30"
 }
