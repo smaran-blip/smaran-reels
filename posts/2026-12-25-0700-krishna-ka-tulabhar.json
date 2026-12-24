@@ -27,9 +27,11 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-25-0700-krishna-ka-tulabhar.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-25-0700-krishna-ka-tulabhar.jpg",
   "status": {
-    "instagram": "ready",
+    "instagram": "scheduled",
     "youtube": "ready"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b2d34189b795f9a8da7649e"
+  },
   "pushed_at": "2026-12-24T20:29:25+05:30"
 }
