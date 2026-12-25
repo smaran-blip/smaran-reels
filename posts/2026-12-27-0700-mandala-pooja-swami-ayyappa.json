@@ -27,9 +27,11 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-27-0700-mandala-pooja-swami-ayyappa.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-27-0700-mandala-pooja-swami-ayyappa.jpg",
   "status": {
-    "instagram": "ready",
+    "instagram": "scheduled",
     "youtube": "ready"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b2de03d9150bd720a160d4e"
+  },
   "pushed_at": "2026-12-24T22:58:01+05:30"
 }
