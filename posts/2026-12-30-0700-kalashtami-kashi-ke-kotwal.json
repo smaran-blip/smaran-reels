@@ -27,9 +27,11 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-30-0700-kalashtami-kashi-ke-kotwal.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-30-0700-kalashtami-kashi-ke-kotwal.jpg",
   "status": {
-    "instagram": "ready",
+    "instagram": "scheduled",
     "youtube": "ready"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b2de03f1190b2fe846d1974"
+  },
   "pushed_at": "2026-12-24T22:49:24+05:30"
 }
