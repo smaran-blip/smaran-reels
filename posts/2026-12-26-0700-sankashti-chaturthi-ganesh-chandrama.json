@@ -27,9 +27,11 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-26-0700-sankashti-chaturthi-ganesh-chandrama.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-26-0700-sankashti-chaturthi-ganesh-chandrama.jpg",
   "status": {
-    "instagram": "ready",
+    "instagram": "scheduled",
     "youtube": "ready"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b2de03d3b7750b7ea63fb84"
+  },
   "pushed_at": "2026-12-24T20:53:21+05:30"
 }
