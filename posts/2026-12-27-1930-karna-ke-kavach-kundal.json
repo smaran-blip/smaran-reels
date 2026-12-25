@@ -27,9 +27,11 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-27-1930-karna-ke-kavach-kundal.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-27-1930-karna-ke-kavach-kundal.jpg",
   "status": {
-    "instagram": "ready",
+    "instagram": "scheduled",
     "youtube": "ready"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b2de03e9150bd720a160d4f"
+  },
   "pushed_at": "2026-12-24T22:32:52+05:30"
 }
