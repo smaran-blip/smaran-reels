@@ -27,9 +27,11 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-31-0700-rukmini-ki-chitthi.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-31-0700-rukmini-ki-chitthi.jpg",
   "status": {
-    "instagram": "ready",
+    "instagram": "scheduled",
     "youtube": "ready"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b312d57463a1e36786dcbe9"
+  },
   "pushed_at": "2026-12-24T21:57:00+05:30"
 }
