@@ -27,9 +27,11 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2027-01-01-1930-dharmavyadha-kaushika.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2027-01-01-1930-dharmavyadha-kaushika.jpg",
   "status": {
-    "instagram": "ready",
+    "instagram": "scheduled",
     "youtube": "ready"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b312d59becfa9820181741a"
+  },
   "pushed_at": "2026-12-24T22:10:34+05:30"
 }
