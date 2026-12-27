@@ -27,9 +27,11 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-31-1930-man-ke-paanch-ghode.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-31-1930-man-ke-paanch-ghode.jpg",
   "status": {
-    "instagram": "ready",
+    "instagram": "scheduled",
     "youtube": "ready"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b312d584276e63d63932061"
+  },
   "pushed_at": "2026-12-24T22:00:43+05:30"
 }
