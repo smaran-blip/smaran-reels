@@ -27,9 +27,11 @@
   "video_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/reels/2026-12-30-1930-chyavanprash-ka-naam.mp4",
   "cover_url": "https://raw.githubusercontent.com/smaran-blip/smaran-reels/main/covers/2026-12-30-1930-chyavanprash-ka-naam.jpg",
   "status": {
-    "instagram": "ready",
+    "instagram": "scheduled",
     "youtube": "ready"
   },
-  "buffer": {},
+  "buffer": {
+    "instagram": "6b312d573e18cd5004bc2d4f"
+  },
   "pushed_at": "2026-12-24T21:54:40+05:30"
 }
